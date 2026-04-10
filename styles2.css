@@ -1,0 +1,55 @@
+h1, h2 {
+    text-align: center;
+    font-family: math;
+}
+
+img{
+    max-width: 300px;
+}
+
+body{
+    background-color:rgb(174, 251, 251);
+    
+}
+
+.hobby {
+    width: 450px;
+    height: 600px;
+    background-color:darksalmon;
+    border: solid 1px;
+    text-align: center;
+    border-radius: 15px;
+    padding:10px;
+    animation-name: myAnimation;
+    animation-duration: 30s;
+} 
+
+
+.hobbies {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+@keyframes myAnimation {
+  0%   {background-color: darksalmon;}
+  25%  {background-color: rgb(242, 242, 142);}
+  50%   {background-color: darksalmon;}
+  75%  {background-color: rgb(242, 242, 142);}
+  100%   {background-color: darksalmon;}
+}
+
+.link {
+    margin: 20px;
+}
+
+.contact {
+    width:10cm;
+    border:solid 2px;
+    background-color:rgb(245, 211, 200);
+    padding:5px;
+    margin-top:1cm;
+    border-radius: 15px;
+}
+
+

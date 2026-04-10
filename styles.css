@@ -1,0 +1,36 @@
+.top-heading {
+    color: rgb(30, 96, 189);
+}
+
+.name {
+    background-color:rgb(187, 241, 105);
+    padding:0.2cm;
+    margin-bottom:0.25cm;
+
+}
+.Karen-pic {
+    max-width: 150px;
+}
+hr {
+    margin-bottom: 0;
+}
+
+.section{
+    background-color:rgb(243, 245, 146);
+    padding:0.5px;
+    
+    
+}
+
+.small-image{
+    max-width: 50px;
+}
+
+h1, h2{
+    font-family: math;
+}
+
+.link{
+    margin: 10px;
+}
+
